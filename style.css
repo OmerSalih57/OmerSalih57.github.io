@@ -82,6 +82,11 @@ a {
   color: var(--text);
 }
 
+.menu a.nav-site {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .menu-btn {
   display: none;
   border: 1px solid var(--line);
