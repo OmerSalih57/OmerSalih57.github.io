@@ -97,6 +97,11 @@ a {
   padding: 72px 7vw;
 }
 
+.section,
+.hero {
+  scroll-margin-top: 88px;
+}
+
 .hero {
   display: grid;
   grid-template-columns: 1.3fr 0.7fr;
